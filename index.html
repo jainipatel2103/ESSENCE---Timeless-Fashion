@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1624533523809-3d27d9ea6d80" alt="Hero Fashion"
+                class="img-fluid w-100 h-100 object-fit-cover">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">ESSENCE</h1>
+            <p class="hero-subtitle">Timeless Elegance, Modern Simplicity</p>
+            <button class="btn btn-hero mt-4">
+                Shop Now
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Featured Collection Section -->
+
+    <section class="py-5 px-3 px-md-5">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Featured Collection</h2>
+                <p class="section-subtitle">Curated pieces for the modern wardrobe</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/black dress.jpeg" alt="Black Dress"
+                                class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="me-2">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+                                        </path>
+                                    </svg>
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">DRESSES</p>
+                            <h3 class="product-name">Minimalist Black Dress</h3>
+                            <p class="product-price">$89.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/Denim Jacket.jpeg" alt="Denim Jacket"
+                                class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="me-2">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+                                        </path>
+                                    </svg>
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">OUTERWEAR</p>
+                            <h3 class="product-name">Classic Denim Jacket</h3>
+                            <p class="product-price">$129.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/Black Sneakers.jpeg" alt="Black Sneakers"
+                                class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="me-2">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+                                        </path>
+                                    </svg>
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">FOOTWEAR</p>
+                            <h3 class="product-name">Essential Black Sneakers</h3>
+                            <p class="product-price">$95.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <img src="assets/Comfort Essentials.jpeg"
+                                alt="Comfort Essentials" class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" class="me-2">
+                                        <circle cx="9" cy="21" r="1"></circle>
+                                        <circle cx="20" cy="21" r="1"></circle>
+                                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6">
+                                        </path>
+                                    </svg>
+                                    Quick View
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">BASICS</p>
+                            <h3 class="product-name">Comfort Essentials</h3>
+                            <p class="product-price">$45.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Bestsellers Section -->
+    <section class="py-5 px-3 px-md-5 bg-light">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Bestsellers</h2>
+                <p class="section-subtitle">Our most loved pieces</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <span class="bestseller-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                Bestseller
+                            </span>
+                            <img src="assets/Wool Coat.jpeg" alt="Wool Coat" class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">OUTERWEAR</p>
+                            <h3 class="product-name">Tailored Wool Coat</h3>
+                            <p class="product-price">$199.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <span class="bestseller-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                Bestseller
+                            </span>
+                            <img src="assets/product-overlay.jpeg" alt="Sweater" class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">KNITWEAR</p>
+                            <h3 class="product-name">Cashmere Blend Sweater</h3>
+                            <p class="product-price">$79.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <span class="bestseller-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                Bestseller
+                            </span>
+                            <img src="assets/Trousers.jpeg" alt="Trousers" class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">BOTTOMS</p>
+                            <h3 class="product-name">Silk Blend Trousers</h3>
+                            <p class="product-price">$110.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="product-card">
+                        <div class="product-image-wrapper">
+                            <span class="bestseller-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                                Bestseller
+                            </span>
+                            <img src="assets/Blazer.jpeg" alt="Blazer" class="img-fluid product-image">
+                            <div class="product-overlay">
+                                <button class="btn btn-overlay">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="me-2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <p class="product-category">OUTERWEAR</p>
+                            <h3 class="product-name">Structured Blazer</h3>
+                            <p class="product-price">$159.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Lookbook Section -->
+
+    <section class="py-5 px-3 px-md-5">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Spring Editorial</h2>
+                <p class="section-subtitle">Redefining modern elegance</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-12 col-md-6">
+                    <div class="lookbook-item lookbook-large">
+                        <img src="assets/Urban Sophistication.jpeg" alt="Urban Sophistication" class="img-fluid lookbook-image">
+                        <div class="lookbook-overlay"></div>
+                        <div class="lookbook-content">
+                            <h3 class="lookbook-title">Urban Sophistication</h3>
+                            <p class="lookbook-description">
+                                Explore the collection
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="row g-3">
+                        <div class="col-12">
+                            <div class="lookbook-item">
+                                <img src="assets/Flowing Grace.jpeg" alt="Flowing Grace" class="img-fluid lookbook-image">
+                                <div class="lookbook-overlay"></div>
+                                <div class="lookbook-content">
+                                    <h3 class="lookbook-title">Flowing Grace</h3>
+                                    <p class="lookbook-description">
+                                        Discover more
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="lookbook-item">
+                                <img src="assets/Bold Statements.jpeg" alt="Bold Statements" class="img-fluid lookbook-image">
+                                <div class="lookbook-overlay"></div>
+                                <div class="lookbook-content">
+                                    <h3 class="lookbook-title">Bold Statements</h3>
+                                    <p class="lookbook-description">
+                                        View lookbook
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="lookbook-item">
+                                <img src="assets/Timeless Black.jpeg" alt="Timeless Black" class="img-fluid lookbook-image">
+                                <div class="lookbook-overlay"></div>
+                                <div class="lookbook-content">
+                                    <h3 class="lookbook-title">Timeless Black</h3>
+                                    <p class="lookbook-description">
+                                        Shop the look
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Newsletter Section -->
+    <section class="newsletter-section py-5 px-3">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center text-white">
+                        <h2 class="section-title text-white mb-3">Join Our Community</h2>
+                        <p class="section-subtitle text-white-50 mb-5">Subscribe to receive exclusive offers and early access to new collections</p>
+                        <form id="newsletterForm" class="d-flex flex-column flex-sm-row gap-3 justify-content-center">
+                            <input type="email" class="form-control newsletter-input" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-newsletter">
+                                Subscribe
+                                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ms-2"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                        <p class="text-white-50 small mt-4">We respect your privacy. Unsubscribe at any time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+      <!-- Footer -->
+    <footer class="footer-section py-5 px-3 px-md-5 bg-white border-top">
+        <div class="container-fluid" style="max-width: 1400px;">
+            <div class="row g-4 mb-4">
+                <div class="col-12 col-lg-4">
+                    <h3 class="footer-brand mb-3">ESSENCE</h3>
+                    <p class="footer-tagline mb-4">Timeless fashion for the modern soul</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <h4 class="footer-heading">SHOP</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <h4 class="footer-heading">ABOUT</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-4 col-lg-3">
+                    <h4 class="footer-heading">CUSTOMER CARE</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="mb-4">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 mb-3 mb-md-0">
+                    <p class="footer-copyright mb-0">© 2025 ESSENCE. All rights reserved.</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+        <div id="subscribeToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">Successfully subscribed!</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Thank you for joining our community.
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
